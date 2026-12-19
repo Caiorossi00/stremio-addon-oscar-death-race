@@ -1,7 +1,7 @@
 {
   "name": "oscar-death-race",
   "version": "0.2.0",
-  "description": "Add-on do Stremio com os filmes do Oscar 2027, por categoria",
+  "description": "Catalog of 2027 Oscar films organized by category",
   "private": true,
   "main": "src/server.js",
   "scripts": {
