@@ -86,7 +86,7 @@
     "name": "You Can See Everything",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-    "categories": ["best-picture", "best-cinematography"],
+    "categories": ["best-picture", "best-cinematography", "best-documentary-feature"],
     "status": "prediction"
   },
   {
@@ -384,6 +384,132 @@
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
     "categories": ["best-cinematography"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt39149951",
+    "type": "movie",
+    "name": "American Doctor",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt39149951/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt38037335",
+    "type": "movie",
+    "name": "Ask E. Jean",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt38037335/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37969239",
+    "type": "movie",
+    "name": "The Bend in the River",
+    "releaseInfo": "2025",
+    "poster": "https://images.metahub.space/poster/medium/tt37969239/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt39026593",
+    "type": "movie",
+    "name": "Birds of War",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt39026593/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt43682722",
+    "type": "movie",
+    "name": "14th",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt43682722/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt18163224",
+    "type": "movie",
+    "name": "A Fox Under a Pink Moon",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt18163224/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt27041231",
+    "type": "movie",
+    "name": "Musk",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt27041231/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt44766123",
+    "type": "movie",
+    "name": "NAZA",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt44766123/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt39163347",
+    "type": "movie",
+    "name": "Once Upon a Time in Harlem",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt39163347/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt38983842",
+    "type": "movie",
+    "name": "One in a Million",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt38983842/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt41593500",
+    "type": "movie",
+    "name": "Rehearsals for a Revolution",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt41593500/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37660544",
+    "type": "movie",
+    "name": "Remake",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt37660544/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt36748956",
+    "type": "movie",
+    "name": "Steal This Story, Please!",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt36748956/img",
+    "categories": ["best-documentary-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt39150043",
+    "type": "movie",
+    "name": "To Hold a Mountain",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt39150043/img",
+    "categories": ["best-documentary-feature"],
     "status": "shortlist"
   }
 ]
