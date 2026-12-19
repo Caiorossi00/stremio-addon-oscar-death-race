@@ -5,7 +5,7 @@
     "name": "The Debut",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
-    "categories": ["best-picture", "best-casting", "best-original-score"],
+    "categories": ["best-picture", "best-casting", "best-original-score", "best-original-song"],
     "status": "prediction"
   },
   {
@@ -41,7 +41,7 @@
     "name": "La Bola Negra",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature", "best-original-score"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature", "best-original-score", "best-original-song"],
     "status": "prediction"
   },
   {
@@ -50,7 +50,7 @@
     "name": "The Odyssey",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling", "best-original-score"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-original-song"],
     "status": "prediction"
   },
   {
@@ -374,7 +374,7 @@
     "name": "Wildwood",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-    "categories": ["best-cinematography", "best-original-score"],
+    "categories": ["best-cinematography", "best-original-score", "best-original-song"],
     "status": "shortlist"
   },
   {
@@ -383,7 +383,7 @@
     "name": "Your Mother Your Mother Your Mother",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
-    "categories": ["best-cinematography", "best-original-score"],
+    "categories": ["best-cinematography", "best-original-score", "best-original-song"],
     "status": "shortlist"
   },
   {
@@ -887,7 +887,7 @@
     "name": "Artificial",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt37171180/img",
-    "categories": ["best-original-score"],
+    "categories": ["best-original-score", "best-original-song"],
     "status": "shortlist"
   },
   {
@@ -932,7 +932,7 @@
     "name": "Toy Story 5",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-    "categories": ["best-original-score"],
+    "categories": ["best-original-score", "best-original-song"],
     "status": "shortlist"
   },
   {
@@ -941,7 +941,70 @@
     "name": "Wuthering Heights",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
-    "categories": ["best-original-score"],
+    "categories": ["best-original-score", "best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt36415529",
+    "type": "movie",
+    "name": "Behemoth!",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt36415529/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt34379051",
+    "type": "movie",
+    "name": "By Any Means",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt33612209",
+    "type": "movie",
+    "name": "The Devil Wears Prada 2",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt33612209/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt40210973",
+    "type": "movie",
+    "name": "Gregg Allman: The Music of My Soul",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt40210973/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt32558705",
+    "type": "movie",
+    "name": "The Hunger Games: Sunrise on the Reaping",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt32558705/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt29267789",
+    "type": "movie",
+    "name": "Linda Perry: Let It Die Here",
+    "releaseInfo": "2024",
+    "poster": "https://images.metahub.space/poster/medium/tt29267789/img",
+    "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt27052307",
+    "type": "movie",
+    "name": "Maserati: The Brothers",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt27052307/img",
+    "categories": ["best-original-song"],
     "status": "shortlist"
   }
 ]
