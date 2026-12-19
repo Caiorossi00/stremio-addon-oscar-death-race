@@ -14,7 +14,7 @@
     "name": "Dune: Part Three",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-    "categories": ["best-picture", "best-cinematography"],
+    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling"],
     "status": "prediction"
   },
   {
@@ -50,7 +50,7 @@
     "name": "The Odyssey",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling"],
     "status": "prediction"
   },
   {
@@ -284,7 +284,7 @@
     "name": "The Bride!",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -293,7 +293,7 @@
     "name": "Digger",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -311,7 +311,7 @@
     "name": "Fatherland",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
-    "categories": ["best-cinematography", "best-international-feature"],
+    "categories": ["best-cinematography", "best-international-feature", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -320,7 +320,7 @@
     "name": "The Further Mis-Adventures of Cliff Booth",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -365,7 +365,7 @@
     "name": "Werwulf",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -852,6 +852,33 @@
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt39370613/img",
     "categories": ["best-live-action-short"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt38773219",
+    "type": "movie",
+    "name": "Ebenezer",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+    "categories": ["best-makeup-hairstyling"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt11378946",
+    "type": "movie",
+    "name": "Michael",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt11378946/img",
+    "categories": ["best-makeup-hairstyling"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt29611136",
+    "type": "movie",
+    "name": "Wicker",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+    "categories": ["best-makeup-hairstyling"],
     "status": "shortlist"
   }
 ]
