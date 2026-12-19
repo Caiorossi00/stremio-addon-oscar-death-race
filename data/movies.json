@@ -5,7 +5,7 @@
     "name": "The Debut",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
-    "categories": ["best-picture", "best-casting"],
+    "categories": ["best-picture", "best-casting", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -14,7 +14,7 @@
     "name": "Dune: Part Three",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling"],
+    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -32,7 +32,7 @@
     "name": "The Invite",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
-    "categories": ["best-picture"],
+    "categories": ["best-picture", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -41,7 +41,7 @@
     "name": "La Bola Negra",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -50,7 +50,7 @@
     "name": "The Odyssey",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Project Hail Mary",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
-    "categories": ["best-picture", "best-cinematography"],
+    "categories": ["best-picture", "best-cinematography", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -77,7 +77,7 @@
     "name": "Wild Horse Nine",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -86,7 +86,7 @@
     "name": "You Can See Everything",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
-    "categories": ["best-picture", "best-cinematography", "best-documentary-feature"],
+    "categories": ["best-picture", "best-cinematography", "best-documentary-feature", "best-original-score"],
     "status": "prediction"
   },
   {
@@ -293,7 +293,7 @@
     "name": "Digger",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-    "categories": ["best-cinematography", "best-makeup-hairstyling"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling", "best-original-score"],
     "status": "shortlist"
   },
   {
@@ -302,7 +302,7 @@
     "name": "Disclosure Day",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-original-score"],
     "status": "shortlist"
   },
   {
@@ -374,7 +374,7 @@
     "name": "Wildwood",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-original-score"],
     "status": "shortlist"
   },
   {
@@ -383,7 +383,7 @@
     "name": "Your Mother Your Mother Your Mother",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-original-score"],
     "status": "shortlist"
   },
   {
@@ -878,7 +878,70 @@
     "name": "Wicker",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-    "categories": ["best-makeup-hairstyling"],
+    "categories": ["best-makeup-hairstyling", "best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37171180",
+    "type": "movie",
+    "name": "Artificial",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt37171180/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt1756855",
+    "type": "movie",
+    "name": "Coyote vs. Acme",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt1756855/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37815334",
+    "type": "movie",
+    "name": "The Eyes of Ghana",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt37815334/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37287335",
+    "type": "movie",
+    "name": "Obsession",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt6262770",
+    "type": "movie",
+    "name": "Tenzing",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt29355505",
+    "type": "movie",
+    "name": "Toy Story 5",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+    "categories": ["best-original-score"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt32897959",
+    "type": "movie",
+    "name": "Wuthering Heights",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
+    "categories": ["best-original-score"],
     "status": "shortlist"
   }
 ]
