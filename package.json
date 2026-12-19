@@ -1,0 +1,15 @@
+{
+  "name": "oscar-death-race",
+  "version": "0.2.0",
+  "description": "Add-on do Stremio com os filmes do Oscar 2027, por categoria",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
