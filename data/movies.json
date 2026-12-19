@@ -14,7 +14,7 @@
     "name": "Dune: Part Three",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
-    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling", "best-original-score"],
+    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-sound", "best-visual-effects"],
     "status": "prediction"
   },
   {
@@ -50,7 +50,7 @@
     "name": "The Odyssey",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-original-song"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-original-song", "best-sound", "best-visual-effects"],
     "status": "prediction"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Project Hail Mary",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
-    "categories": ["best-picture", "best-cinematography", "best-original-score"],
+    "categories": ["best-picture", "best-cinematography", "best-original-score", "best-sound", "best-visual-effects"],
     "status": "prediction"
   },
   {
@@ -293,7 +293,7 @@
     "name": "Digger",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-    "categories": ["best-cinematography", "best-makeup-hairstyling", "best-original-score"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-sound", "best-visual-effects"],
     "status": "shortlist"
   },
   {
@@ -302,7 +302,7 @@
     "name": "Disclosure Day",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt15047880/img",
-    "categories": ["best-cinematography", "best-original-score"],
+    "categories": ["best-cinematography", "best-original-score", "best-sound"],
     "status": "shortlist"
   },
   {
@@ -320,7 +320,7 @@
     "name": "The Further Mis-Adventures of Cliff Booth",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-    "categories": ["best-cinematography", "best-makeup-hairstyling"],
+    "categories": ["best-cinematography", "best-makeup-hairstyling", "best-sound"],
     "status": "shortlist"
   },
   {
@@ -374,7 +374,7 @@
     "name": "Wildwood",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
-    "categories": ["best-cinematography", "best-original-score", "best-original-song"],
+    "categories": ["best-cinematography", "best-original-score", "best-original-song", "best-visual-effects"],
     "status": "shortlist"
   },
   {
@@ -869,7 +869,7 @@
     "name": "Michael",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt11378946/img",
-    "categories": ["best-makeup-hairstyling"],
+    "categories": ["best-makeup-hairstyling", "best-sound"],
     "status": "shortlist"
   },
   {
@@ -950,7 +950,7 @@
     "name": "Behemoth!",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt36415529/img",
-    "categories": ["best-original-song"],
+    "categories": ["best-original-song", "best-sound"],
     "status": "shortlist"
   },
   {
@@ -1005,6 +1005,60 @@
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt27052307/img",
     "categories": ["best-original-song"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt22084616",
+    "type": "movie",
+    "name": "Spider-Man: Brand New Day",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+    "categories": ["best-sound", "best-visual-effects"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt33296751",
+    "type": "movie",
+    "name": "Tuner",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt33296751/img",
+    "categories": ["best-sound"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt34384661",
+    "type": "movie",
+    "name": "Godzilla Minus Zero",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
+    "categories": ["best-visual-effects"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt7526136",
+    "type": "movie",
+    "name": "Heart of the Beast",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+    "categories": ["best-visual-effects"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt32565993",
+    "type": "movie",
+    "name": "The Sheep Detectives",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt32565993/img",
+    "categories": ["best-visual-effects"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt30825738",
+    "type": "movie",
+    "name": "Star Wars: The Mandalorian and Grogu",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
+    "categories": ["best-visual-effects"],
     "status": "shortlist"
   }
 ]
