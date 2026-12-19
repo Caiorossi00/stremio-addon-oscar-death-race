@@ -266,7 +266,7 @@
     "name": "Fjord",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-    "categories": ["best-casting", "best-cinematography", "best-international-feature"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -293,7 +293,7 @@
     "name": "Digger",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
-    "categories": ["best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-sound", "best-visual-effects"],
+    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling", "best-original-score", "best-sound", "best-visual-effects"],
     "status": "shortlist"
   },
   {
@@ -311,7 +311,7 @@
     "name": "Fatherland",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
-    "categories": ["best-cinematography", "best-international-feature", "best-makeup-hairstyling"],
+    "categories": ["best-picture", "best-cinematography", "best-international-feature", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
@@ -356,7 +356,7 @@
     "name": "Rose",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt25399154/img",
-    "categories": ["best-cinematography", "best-international-feature"],
+    "categories": ["best-picture", "best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -365,7 +365,7 @@
     "name": "Werwulf",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
-    "categories": ["best-cinematography", "best-makeup-hairstyling"],
+    "categories": ["best-picture", "best-cinematography", "best-makeup-hairstyling"],
     "status": "shortlist"
   },
   {
