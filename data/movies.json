@@ -41,7 +41,7 @@
     "name": "La Bola Negra",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
-    "categories": ["best-picture", "best-casting", "best-cinematography"],
+    "categories": ["best-picture", "best-casting", "best-cinematography", "best-international-feature"],
     "status": "prediction"
   },
   {
@@ -59,7 +59,7 @@
     "name": "Possible Love",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
-    "categories": ["best-picture"],
+    "categories": ["best-picture", "best-international-feature"],
     "status": "prediction"
   },
   {
@@ -266,7 +266,7 @@
     "name": "Fjord",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
-    "categories": ["best-casting", "best-cinematography"],
+    "categories": ["best-casting", "best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -275,7 +275,7 @@
     "name": "All of a Sudden",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt36834996/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -311,7 +311,7 @@
     "name": "Fatherland",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -356,7 +356,7 @@
     "name": "Rose",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt25399154/img",
-    "categories": ["best-cinematography"],
+    "categories": ["best-cinematography", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -482,7 +482,7 @@
     "name": "Rehearsals for a Revolution",
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt41593500/img",
-    "categories": ["best-documentary-feature"],
+    "categories": ["best-documentary-feature", "best-international-feature"],
     "status": "shortlist"
   },
   {
@@ -645,6 +645,78 @@
     "releaseInfo": "2026",
     "poster": "https://images.metahub.space/poster/medium/tt48604736/img",
     "categories": ["best-documentary-short"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt36462731",
+    "type": "movie",
+    "name": "Adult Supervision",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt36462731/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt38820979",
+    "type": "movie",
+    "name": "Ben'Imana",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt38820979/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt39328391",
+    "type": "movie",
+    "name": "Coward",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt39328391/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt21188986",
+    "type": "movie",
+    "name": "The Dreamed Adventure",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt21188986/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt29512008",
+    "type": "movie",
+    "name": "Filipiñana",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt29512008/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt37118301",
+    "type": "movie",
+    "name": "Minotaur",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt37118301/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt34386754",
+    "type": "movie",
+    "name": "Once Upon a Time in the Middle East",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt34386754/img",
+    "categories": ["best-international-feature"],
+    "status": "shortlist"
+  },
+  {
+    "id": "tt34888026",
+    "type": "movie",
+    "name": "Woman Unknown",
+    "releaseInfo": "2026",
+    "poster": "https://images.metahub.space/poster/medium/tt34888026/img",
+    "categories": ["best-international-feature"],
     "status": "shortlist"
   }
 ]
