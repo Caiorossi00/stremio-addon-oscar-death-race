@@ -16,3 +16,7 @@ Explore the Oscar shortlist, discover films across different categories, and fol
 Oscar Death Race is a community project made for movie enthusiasts following the road to the Academy Awards.
 
 _No videos, torrents, or media files are hosted by this add-on._
+
+## Preview
+
+![Oscar Death Race running in Stremio](data/images/stremio-ui.png)
