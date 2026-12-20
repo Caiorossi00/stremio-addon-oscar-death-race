@@ -10,6 +10,18 @@ What is the goal of this add-on?
 
 The goal of Oscar Death Race is to provide a centralized catalog of films competing for the 2027 Academy Awards. By organizing titles by category and bringing together films that appear in multiple categories, the add-on makes it easier to discover the contenders and follow the awards season.
 
+## How to Use
+
+1. Open **Stremio** on your device.
+2. Go to the **Add-ons** section.
+3. Find the option to install an add-on using a URL.
+4. Copy and paste the following address:
+
+   `https://stremio-addon-oscar-death-race.onrender.com/`
+
+5. Confirm the installation.
+6. Go back to Stremio and look for the **Oscar 2027** catalog.
+
 ## Features
 
 - **Oscar 2027 Catalog** - Explore films featured in the awards season.
