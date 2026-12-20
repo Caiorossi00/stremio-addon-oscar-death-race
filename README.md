@@ -1,12 +1,16 @@
 # Oscar Death Race
 
-**The Oscar race, one film at a time.**
-
 Oscar Death Race is a Stremio add-on dedicated to the Academy Awards, bringing together films competing across the 2027 Oscar categories in one place.
 
-Explore the Oscar shortlist, discover films across different categories, and follow the awards season as the race unfolds.
+## What is an Oscar Death Race?
 
-### Features
+An Oscar Death Race is a movie-watching challenge in which participants try to watch as many Oscar-nominated films as possible before the Academy Awards ceremony. The goal is to catch up with the awards season, explore films across different categories, and complete your own Oscar marathon.
+
+What is the goal of this add-on?
+
+The goal of Oscar Death Race is to provide a centralized catalog of films competing for the 2027 Academy Awards. By organizing titles by category and bringing together films that appear in multiple categories, the add-on makes it easier to discover the contenders and follow the awards season.
+
+## Features
 
 - **Oscar 2027 Catalog** - Explore films featured in the awards season.
 - **Category Browsing** - Discover films organized by Oscar categories.
