@@ -27,4 +27,4 @@ _No videos, torrents, or media files are hosted by this add-on._
 
 ---
 
-Created and maintained by **[Caio Rossi](https://caiorossi.dev)**
+Created and maintained by **[Caio Rossi](https://www.instagram.com/caiorossi.dev)**
