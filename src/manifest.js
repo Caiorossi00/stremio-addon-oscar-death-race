@@ -4,7 +4,7 @@ const manifest = {
   id: 'community.oscar-death-race',
   version: '0.2.0',
   name: 'Oscar Death Race',
-  description: 'Catalog of 2027 Oscar films organized by category',
+  description: 'Catalog of 2027 Oscar films organized by category, developed by @Caiorossi.dev',
   resources: ['catalog'],
   types: ['movie'],
 
