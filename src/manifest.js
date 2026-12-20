@@ -2,9 +2,10 @@ const categories = require('../data/categories.json');
 
 const manifest = {
   id: 'community.oscar-death-race',
-  version: '0.2.0',
+  version: '1.0.0',
   name: 'Oscar Death Race',
   description: 'Catalog of 2027 Oscar films organized by category, developed by @Caiorossi.dev',
+  logo: 'https://stremio-addon-oscar-death-race.onrender.com/data/images/logo.png',
   resources: ['catalog'],
   types: ['movie'],
 
