@@ -2,6 +2,12 @@
   "name": "oscar-death-race",
   "version": "0.2.0",
   "description": "Catalog of 2027 Oscar films organized by category",
+  "author": "Caio Rossi (https://caiorossi.dev)",
+  "homepage": "https://github.com/Caiorossi00/stremio-addon-oscar-death-race",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Caiorossi00/stremio-addon-oscar-death-race.git"
+  },
   "private": true,
   "main": "src/server.js",
   "scripts": {

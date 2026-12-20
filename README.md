@@ -24,3 +24,7 @@ _No videos, torrents, or media files are hosted by this add-on._
 ## Preview
 
 ![Oscar Death Race running in Stremio](data/images/stremio-ui.png)
+
+---
+
+Created and maintained by **[Caio Rossi](https://caiorossi.dev)**
