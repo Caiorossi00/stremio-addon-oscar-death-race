@@ -5,7 +5,7 @@ const manifest = {
   version: '1.0.0',
   name: 'Oscar Death Race',
   description: 'Catalog of 2027 Oscar films organized by category, developed by @Caiorossi.dev',
-  logo: 'https://stremio-addon-oscar-death-race.onrender.com/data/images/logo.png',
+  logo: 'https://github.com/Caiorossi00/stremio-addon-oscar-death-race/blob/main/data/images/logo.png?raw=true',
   resources: ['catalog'],
   types: ['movie'],
 
