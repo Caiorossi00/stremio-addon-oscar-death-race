@@ -3,4 +3,4 @@ const addonInterface = require('./addon');
 
 const port = Number(process.env.PORT) || 7001;
 
-serveHTTP(addonInterface, { port });
+serveHTTP(addonInterface, { port, cacheMaxAge: 604800 });

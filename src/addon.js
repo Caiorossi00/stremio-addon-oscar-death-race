@@ -18,6 +18,9 @@ builder.defineCatalogHandler(async ({ type, id, extra }) => {
       categoryName: extra.genre,
       skip: extra.skip,
     }),
+    cacheMaxAge: 604800,
+    staleRevalidate: 2592000,
+    staleError: 2592000,
   };
 });
 
